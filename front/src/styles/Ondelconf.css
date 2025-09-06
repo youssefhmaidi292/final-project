@@ -1,0 +1,29 @@
+.modalov {
+  position: fixed;          
+  inset: 0;                 
+  background: rgba(0,0,0,.55);
+  display: grid;
+  place-items: center;     
+  z-index: 1000;
+}
+
+.modalco {
+  background: var(--sage);
+  padding: 30px 40px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modalco input {
+  padding: 8px;
+  font-size: 1rem;
+}
+
+.modalco button {
+  padding: 8px;
+  cursor: pointer;
+}

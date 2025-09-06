@@ -1,0 +1,109 @@
+.comme{
+  background: var(--cream);
+  border: 1px solid var(--sage);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: var(--box-glow);
+  max-width: 600px;
+  margin: 1.5rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.comme h3,
+.comme h4{
+  font-size: 1.25rem;
+  color: var(--forest);
+  text-align: center;
+}
+
+
+.comme textarea{
+  width: 100%;
+  min-height: 90px;
+  padding: 1rem;
+  border: 1px solid var(--sage);
+  border-radius: 12px;
+  resize: vertical;
+  background: var(--white);
+  color: var(--black);
+  font-family: inherit;
+  transition: border-color .3s;
+}
+.comme textarea:focus{
+  outline: none;
+  border-color: var(--forest);
+}
+
+.comme button,
+.upcan button{
+  padding: .6rem 1.8rem;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color .3s, transform .3s;
+}
+.comme button{
+  align-self: center;
+  background: var(--sage);
+  color: var(--white);
+}
+.comme button:hover,
+.upcan button:hover{
+  background: var(--forest);
+  transform: translateY(-1px);
+}
+.upcan{
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+
+
+
+/* single comment */
+.coms {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+.com{
+  background: var(--white);
+  border-radius: 12px;
+  padding: 1.2rem 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  text-align: center;
+  transition: box-shadow .3s;
+}
+.com:hover{
+  box-shadow: var(--box-glow);
+}
+.com p:first-child{           
+  font-weight: 600;
+  color: var(--forest);
+}
+.com p:last-child{            
+  color: var(--black);
+  flex: 1;
+  margin-left: .75rem;
+}
+
+.com button{
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: var(--sage);
+  transition: color .3s;
+}
+.com button:hover{
+  color: var(--forest);
+}

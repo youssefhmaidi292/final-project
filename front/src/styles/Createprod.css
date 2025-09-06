@@ -1,0 +1,43 @@
+.creprod{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+
+
+.creprod input{
+  color: black;
+  width:100%;
+  max-width:420px;
+}
+
+.creprod > button{
+  position:relative;
+  padding:.7rem 2.5rem;
+  background:var(--sage);
+  color:var(--white);
+  border:none;
+  border-radius:25px;
+  font-weight:600;
+  cursor:pointer;
+  transition:background-color .3s, box-shadow .3s, transform .3s;
+      margin-bottom: 30px;
+
+  
+}
+.creprod > button:hover{
+  background:var(--forest);
+  box-shadow:var(--box-glow);
+  transform:translateY(-2px);
+}
+
+
+
+/* responsive tweak */
+@media(max-width:480px){
+  .creprod{padding:2rem 1rem;}
+}

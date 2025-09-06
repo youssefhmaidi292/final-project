@@ -1,0 +1,114 @@
+.reg{
+  position:relative;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:url('../assets/img1.jpg') center/cover no-repeat fixed;
+  margin-top: 60px;
+}
+
+
+.filter{
+  position:fixed;
+  inset:0;
+  background:rgba(45,74,34,.65);
+  backdrop-filter:blur(4px);
+  z-index:0;
+}
+
+.form1{
+   position:relative;
+  z-index:1;
+  width:100%;
+  max-width:420px;
+  padding:2.5rem 2rem;
+  background:rgba(245,245,240,.15);
+  border:1px solid rgba(124,152,133,.35);
+  border-radius:12px;
+  color:var(--white);
+  box-shadow:0 8px 32px rgba(0,0,0,.35);
+  backdrop-filter:blur(10px);
+  display:flex;
+  flex-direction:column;
+  gap:1.1rem;
+  margin-top: 60px;
+}
+
+.form1 h1{
+  text-align:center;
+  font-size:1.75rem;
+  margin-bottom:.25rem;
+  text-shadow:var(--text-glow);
+}
+
+.form1 div{
+  display:flex;
+  flex-direction:column;
+  gap:.35rem;
+}
+
+.form1 label{
+  font-size:.9rem;
+  color:var(--cream);
+  text-shadow:0 1px 2px rgba(0,0,0,.8);
+}
+
+.form1 input{
+  padding:.75rem .9rem;
+  border:1px solid var(--sage);
+  border-radius:6px;
+  background:rgba(0,0,0,.25);
+  color:var(--white);
+  transition:border-color .3s, box-shadow .3s;
+}
+
+.form1 input::placeholder{
+  color:var(--cream);
+  opacity:.85;
+  text-shadow:0 1px 2px rgba(0,0,0,.8);
+}
+
+.form1 input:focus{
+  outline:none;
+  border-color:var(--sage);
+  box-shadow:0 0 0 2px var(--glow-color), 0 0 8px var(--glow-color);
+}
+
+.form1 button{
+  align-self:center;
+  margin-top:.5rem;
+  padding:.7rem 2.5rem;
+  background:var(--sage);
+  color:var(--white);
+  border-radius:25px;
+  font-weight:600;
+  transition:background-color .3s, box-shadow .3s, transform .3s;
+}
+
+.form1 button:hover{
+  background:var(--forest);
+  box-shadow:var(--box-glow);
+  transform:translateY(-2px);
+}
+
+.form1 h5{
+  text-align:center;
+  font-size:.85rem;
+  color:var(--cream);
+}
+
+.form1 h5 a{
+  color:var(--cream);
+  font-weight:600;
+  transition:color .3s;
+}
+
+.form1 h5 a:hover{
+  color:var(--white);
+  text-shadow:var(--text-glow);
+}
+
+@media(max-width:480px){
+  .form1{padding:2rem 1.5rem;}
+}

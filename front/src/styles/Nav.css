@@ -1,0 +1,224 @@
+.nav{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:.75rem 3rem;
+  background:var(--cream);
+  box-shadow:0 2px 6px rgba(0,0,0,.06);
+  transition:background-color .3s, padding-left .3s;
+  z-index: 1000;  
+}
+.nav-home{
+  position:absolute;
+  top:0;left:0;right:0;
+  background:rgba(245,245,240,.9);
+  backdrop-filter:blur(4px);
+  z-index:999;
+}
+
+
+.logo img{
+  height:42px;
+}
+
+
+.con .nav-links{
+  display:flex;
+  align-items:center;
+  gap:1.25rem;
+}
+.nav-links p{
+  position:relative;
+  font-size:.95rem;
+  color:var(--forest);
+  cursor:pointer;
+  transition:color .25s;
+}
+.nav-links p:hover{color:var(--sage);}
+.nav-links a{padding:.25rem .5rem;}
+
+
+.dropc{position:relative;}
+.dropdown{
+  position:absolute;
+  top:100%;left:0;
+  width:240px;
+  background:var(--white);
+  border:1px solid var(--sage);
+  border-radius:4px;
+  box-shadow:0 4px 12px rgba(0,0,0,.08);
+  padding:.5rem 0;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(-8px);
+  transition:opacity .3s, transform .3s;
+}
+.dropdown.visible{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+.d1{position:relative;}
+.d1>p{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:.5rem 1rem;
+  color:var(--forest);
+}
+.d1>p:hover{background:var(--cream);}
+.drop{
+  position:absolute;
+  left:100%;top:0;
+  width:200px;
+  background:var(--white);
+  border:1px solid var(--sage);
+  border-radius:4px;
+  padding:.5rem 0;
+  opacity:0;
+  visibility:hidden;
+  transform:translateX(-8px);
+  transition:opacity .3s, transform .3s;
+  z-index: 1000000000000;
+
+}
+.drop.visible{
+  opacity:1;
+  visibility:visible;
+  transform:translateX(0);
+}
+.drop p a{
+  display:block;
+  padding:.4rem 1rem;
+  font-size:.9rem;
+  color:var(--forest);
+}
+.drop p a:hover{background:var(--cream);}
+
+.ac button{
+  background:var(--sage);
+  color:var(--white);
+  padding:.5rem 1.1rem;
+  margin-left:.5rem;
+  border-radius:20px;
+  font-size:.85rem;
+  transition:background-color .3s, transform .2s;
+}
+.ac button:hover{background:var(--forest);transform:scale(1.05);}
+
+
+.personal{
+  display:flex;
+  align-items:center;
+  gap:.75rem;
+  color:var(--forest);
+  position: relative;
+}
+
+.sho{
+  position: absolute;
+  left: 45px;
+  bottom: 15px;
+}
+
+.account{position:relative;}
+.pac{
+  position:absolute;
+  top:100%;right:0;
+  width:160px;
+  background:var(--white);
+  border:1px solid var(--sage);
+  border-radius:4px;
+  box-shadow:0 4px 12px rgba(0,0,0,.08);
+  padding:.5rem 0;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(-8px);
+  transition:opacity .3s, transform .3s;
+}
+.pac.visible{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+.pac p a{
+  display:block;
+  padding:.4rem 1rem;
+  font-size:.9rem;
+  color:var(--forest);
+}
+.pac p a:hover{background:var(--cream);}
+.sho{
+  font-size:.75rem;
+  background:var(--forest);
+  color:var(--white);
+  border-radius:50%;
+  width:18px;height:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+
+.icon{display:none;font-size:1.4rem;color:var(--forest);cursor:pointer;}
+
+
+@media(max-width:768px){
+  .nav-links{
+    position:fixed;
+    inset:0 0 0 auto;
+    flex-direction:column;
+    align-items:flex-start;
+    width:70vw;
+    max-width:260px;
+    background:var(--cream);
+    padding:4rem 1.5rem 2rem;
+    transform:translateX(100%);
+    transition:transform .35s;
+    box-shadow:-4px 0 12px rgba(0,0,0,.1);
+  }
+  .nav-links.show{
+    transform:translateX(0);
+  }
+  .dropdown,
+  .drop{position:static;
+    border:none;
+    box-shadow:none;}
+  .icon{display:block;}
+}
+
+
+.nav-links a,
+.nav-links p{
+  color: var(--forest);
+  transition: color .25s, text-shadow .3s;
+}
+.nav-links a:hover,
+.nav-links p:hover{
+  color: var(--sage);         
+  text-shadow: var(--text-glow); 
+}
+
+
+.ac button{
+  background: var(--sage);
+  color: var(--white);
+  transition: background-color .3s, box-shadow .3s;
+}
+.ac button:hover{
+  background: var(--forest); 
+  box-shadow: var(--box-glow);
+}
+
+
+.drop a,
+.pac a{
+  color: var(--forest);
+  transition: color .25s, text-shadow .3s;
+}
+.drop a:hover,
+.pac a:hover{
+  color: var(--sage);
+  text-shadow: var(--text-glow);
+}

@@ -1,0 +1,114 @@
+.about{
+  background: var(--cream);         
+  width: 100%;
+  padding: 4rem 1rem;
+}
+
+.about2{
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 2rem;                        
+  align-items: flex-start;
+  margin-top: 30px;
+}
+
+
+.why{
+  flex: 1 1 400px;
+  background: var(--white);
+  border: none;                    
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 4px 20px rgba(45,74,34,.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.why h1{
+  font-size: 1.6rem;
+  color: var(--forest);
+  margin-bottom: .5rem;
+}
+
+.why p{
+  font-size: 1rem;
+  color: var(--black);
+  line-height: 1.5;
+}
+
+.why button{
+  width: 100%;
+  max-width: 260px;
+  margin: .35rem auto;
+  padding: .8rem 0;
+  background: var(--sage);
+  color: var(--white);
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color .3s;
+}
+.why button:hover{ background: var(--forest); }
+
+
+.dynamic-content{
+  flex: 2 1 600px;
+}
+
+.goals,
+.ser{
+  margin-bottom: 2rem;
+}
+
+.goals h2,
+.ser h2{
+  font-size: 1.5rem;
+  color: var(--forest);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.goal,
+.serv{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.goal1,
+.ser1{
+  background: var(--white);
+  border: none;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(45,74,34,.06);
+  transition: transform .2s;
+}
+.goal1:hover,
+.ser1:hover{
+  transform: translateY(-3px);
+}
+
+.goal1 h3,
+.ser1 h3{
+  font-size: 1.1rem;
+  color: var(--forest);
+  margin-bottom: .5rem;
+}
+.goal1 p,
+.ser1 p{
+  font-size: .9rem;
+  color: var(--black);
+  line-height: 1.4;
+}
+
+
+@media (max-width: 768px){
+  .about2{ flex-direction: column; gap: 2rem; }
+  .why{ margin: 0; }
+}

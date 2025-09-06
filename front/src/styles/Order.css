@@ -1,0 +1,110 @@
+/* ---------- TOKENS (already in App.css) ---------- */
+
+.cart1{
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cart1 h2{
+  text-align: center;
+  margin-bottom: 1rem;
+  color: var(--forest);
+}
+
+.cart-header{
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 0.8fr 1fr  ;
+  gap: 1rem;
+  width: 100%;
+  max-width: 900px;
+  font-weight: 700;
+  color: var(--forest);
+  border-bottom: 2px solid var(--sage);
+  padding-bottom: .5rem;
+}
+
+.items{
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  gap: 1rem;
+  width: 100%;
+  max-width: 900px;
+  align-items: center;
+  padding: .75rem 0;
+  border-bottom: 1px solid var(--sage);
+}
+
+.items p,
+.items span{
+  margin: 0;
+  text-align: center;
+  color: var(--black);
+}
+
+.items button{
+  border: none;
+  width: 32px;
+  height: 32px;
+  font-size: 20px;
+  cursor: pointer;
+  background: var(--cream);
+  color: var(--forest);
+  border-radius: 50%;
+}
+.items button:disabled{ opacity: .4; cursor: not-allowed; }
+
+.items p:last-child i{
+  color: var(--forest);
+  cursor: pointer;
+  transition: color .3s;
+}
+.items p:last-child i:hover{ color: #e91e63; }
+
+.total{
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--forest);
+  margin-top: 1rem;
+}
+
+.upcan,
+.cart1 > button{
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.upcan button,
+.cart1 > button{
+  padding: .75rem 1.8rem;
+  font-size: 1rem;
+  cursor: pointer;
+  background: var(--sage);
+  color: var(--white);
+  border-radius: 25px;
+  transition: background-color .3s;
+}
+.upcan button:hover,
+.cart1 > button:hover{ background: var(--forest); }
+
+.status{
+  position: absolute;
+  top: 18%;
+  right: 10%;
+  padding: .5rem 1rem;
+  border-radius: 12px;
+  font-weight: 600;
+  color: var(--white);
+}
+.status.Pending{ background: var(--sage); }
+.status.Cancelled{ background: #e91e63; }
+
+@media (max-width: 768px){
+  .cart-header,
+  .items{
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  }
+}

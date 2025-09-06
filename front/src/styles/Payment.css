@@ -1,0 +1,115 @@
+.cart11{
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 0.8fr 1fr  ;
+  gap: 1rem;
+  width: 100%;
+  max-width: 900px;
+  font-weight: 700;
+  color: var(--forest);
+  border-bottom: 2px solid var(--sage);
+  padding-bottom: .5rem;
+}
+
+.item11{
+  display: grid;
+  grid-template-columns: 3fr 1.5fr 1fr 1.5fr ;
+  gap: 1rem;
+  width: 100%;
+  max-width: 900px;
+  align-items: center;
+  padding: .75rem 0;
+  border-bottom: 1px solid var(--sage);
+}
+
+
+button{
+  border:none;
+  background:none;
+  font-family:inherit;
+  cursor:pointer;
+}
+
+.payment-buttons{
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+  margin-top:1.5rem;
+  gap:1rem;
+}
+
+.cod-btn,
+.paypal-wrapper{
+  width:100%;
+  max-width:400px;
+  margin:0 auto;
+  padding:12px 0;
+  border-radius:4px;
+  font-size:1rem;
+  transition:all .25s ease;
+  margin: 10px 0;
+}
+
+.cod-btn{
+  color:var(--cream);
+  background:var(--forest);
+  box-shadow:var(--box-glow);
+}
+.cod-btn:hover{
+  background:var(--sage);
+  color:var(--black);
+}
+
+.paypal-wrapper{
+  box-shadow:var(--box-glow);
+  background:var(--white);  
+}
+
+.form{
+  width: 1000px;
+}
+
+.StripeElement {
+  height: 48px !important;
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  font-size: 16px;
+}
+
+
+.payment-button-wrapper {
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+  height: 100%;  
+  margin-bottom: 30px
+          
+}
+
+.payment-button {
+  padding: 0.7rem 2.5rem;
+  background: var(--sage);
+  color: var(--white);
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+
+.payment-button:hover:not(:disabled) {
+  background: var(--forest);
+  box-shadow: var(--box-glow);
+  transform: translateY(-2px);
+}
+
+.payment-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+
+
